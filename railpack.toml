@@ -1,2 +1,0 @@
-[build]
-cmd = "cd 'tg (1)' && python main.py"
